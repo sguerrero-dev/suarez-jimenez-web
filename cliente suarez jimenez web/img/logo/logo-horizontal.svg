@@ -1,0 +1,18 @@
+<svg viewBox="0 0 640 140" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .word{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:700;fill:#071a34;}
+      .sub{font-family:Arial,Helvetica,sans-serif;font-weight:600;fill:#2c5fa8;letter-spacing:2.5px;}
+    </style>
+  </defs>
+  <g transform="translate(10,14)">
+    <circle cx="24" cy="8" r="3" fill="#071a34"/>
+    <rect x="22.3" y="10" width="3.4" height="29" rx="1.7" fill="#071a34"/>
+    <rect x="13" y="39" width="22" height="3.4" rx="1.7" fill="#071a34"/>
+    <path d="M9 14 h30" stroke="#071a34" stroke-width="3" stroke-linecap="round"/>
+    <path d="M5 14 L13 14 L9 25 Z" fill="#071a34"/>
+    <path d="M35 14 L43 14 L39 25 Z" fill="#071a34"/>
+  </g>
+  <text x="112" y="66" class="word" font-size="42">Suárez Jiménez</text>
+  <text x="114" y="94" class="sub" font-size="14">SERVICIOS LEGALES Y CONSULTORÍAS</text>
+</svg>
